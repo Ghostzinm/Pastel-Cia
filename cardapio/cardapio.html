@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardápio — Pastel & Cia</title>
+<meta name="description" content="Monte seu pedido de pastéis artesanais e caldo de cana da Pastel & Cia e finalize em segundos pelo WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<!-- reaproveita os tokens visuais (cores, fontes) da landing page -->
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/cardapio.css">
+</head>
+<body class="corpo-cardapio">
+
+<!-- =================== HEADER =================== -->
+<header class="header-cardapio" id="headerCardapio">
+  <div class="container header-cardapio-conteudo">
+
+    <a href="index.html" class="botao-voltar" aria-label="Voltar para a página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+      <span>Voltar</span>
+    </a>
+
+    <a href="index.html" class="logo logo-cardapio">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M8 24c0-9 7-16 16-16s16 7 16 16-7 14-16 14S8 33 8 24Z" fill="#C7921A"/>
+        <path d="M12 24c0-7 5.4-12.5 12-12.5S36 17 36 24s-5.4 11-12 11-12-4-12-11Z" fill="#F0B429"/>
+        <path d="M17 17c2.5 3 2.5 8 0 11M24 15c2.5 4 2.5 10 0 14M31 17c2.5 3 2.5 8 0 11" stroke="#B5312B" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-texto-desktop">Pastel <span class="logo-e">&amp;</span> Cia</span>
+    </a>
+
+    <label class="busca-cardapio" for="campoBusca">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="search" id="campoBusca" placeholder="Buscar por sabor, categoria..." autocomplete="off">
+    </label>
+
+    <button class="botao-carrinho-icone" id="botaoCarrinhoIcone" aria-label="Abrir carrinho de pedidos">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2.5 3h2.4l2.2 11.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6"/></svg>
+      <span class="badge-carrinho" id="badgeCarrinho" hidden>0</span>
+    </button>
+
+  </div>
+</header>
+
+<!-- =================== CONTEÚDO PRINCIPAL =================== -->
+<main class="pagina-cardapio">
+  <div class="container layout-cardapio">
+
+    <section class="conteudo-cardapio">
+
+      <div class="cabecalho-pagina-cardapio">
+        <span class="eyebrow">monte seu pedido</span>
+        <h1 class="titulo-secao">Cardápio</h1>
+        <p class="subtitulo-secao">Escolha seus sabores favoritos, adicione ao carrinho e finalize o pedido em poucos segundos direto pelo WhatsApp.</p>
+      </div>
+
+      <!-- categorias geradas dinamicamente via cardapio-app.js -->
+      <div class="chips-categorias" id="chipsCategorias" role="tablist" aria-label="Categorias do cardápio"></div>
+
+      <!-- grade de produtos gerada dinamicamente via cardapio-app.js -->
+      <div class="grade-produtos" id="gradeProdutos" aria-live="polite"></div>
+
+      <div class="estado-vazio" id="estadoVazio" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <p>Nenhum produto encontrado. Tente buscar por outro nome ou sabor.</p>
+      </div>
+
+    </section>
+
+    <!-- =================== CARRINHO (sidebar desktop / painel mobile) =================== -->
+    <aside class="carrinho-painel" id="carrinhoPainel" aria-label="Seu carrinho">
+      <div class="carrinho-cabecalho">
+        <h2>Seu pedido</h2>
+        <button class="fechar-carrinho" id="fecharCarrinho" aria-label="Fechar carrinho">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="carrinho-corpo" id="carrinhoCorpo">
+        <!-- itens do carrinho, gerados via JS -->
+      </div>
+
+      <div class="carrinho-rodape">
+        <div class="linha-total">
+          <span>Subtotal</span>
+          <span id="carrinhoSubtotal">R$ 0,00</span>
+        </div>
+        <p class="aviso-taxa">Taxa de entrega e forma de pagamento são combinadas diretamente no WhatsApp.</p>
+        <button class="botao botao-primario botao-finalizar" id="botaoFinalizar" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1s-.7.8-.9 1c-.2.2-.3.2-.6.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5s-.6-1.5-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+          Finalizar Pedido pelo WhatsApp
+        </button>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<!-- overlay usado para fechar o carrinho (mobile) e o modal -->
+<div class="overlay-geral" id="overlayGeral" hidden></div>
+
+<!-- =================== BARRA FIXA MOBILE =================== -->
+<div class="barra-carrinho-mobile" id="barraCarrinhoMobile" hidden>
+  <div class="info-barra-mobile">
+    <span class="qtd-barra-mobile" id="qtdBarraMobile">0 itens</span>
+    <span class="total-barra-mobile" id="totalBarraMobile">R$ 0,00</span>
+  </div>
+  <button class="botao botao-primario" id="botaoContinuarMobile">Continuar Pedido</button>
+</div>
+
+<!-- feedback ao adicionar produto -->
+<div class="toast-adicionado" id="toastAdicionado" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+  Adicionado ao carrinho
+</div>
+
+<script src="../js/menu.js"></script>
+<script src="../js/cardapio-app.js"></script>
+</body>
+</html>

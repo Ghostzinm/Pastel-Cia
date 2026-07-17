@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pastel & Cia — Pastéis Artesanais e Caldo de Cana</title>
+<meta name="description" content="Pastéis artesanais fritos na hora e caldo de cana natural. Massa feita diariamente, recheio generoso e o sabor de sempre.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+
+<!-- =================== NAVBAR =================== -->
+<header class="navbar" id="navbar">
+  <div class="container">
+    <a href="#topo" class="logoimg logo">
+      <img src="./img/logo.png" alt="logo" >
+      Pastel <span class="logo-e">&amp;</span> Cia
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#sobre">Nossa História</a>
+      <a href="#localizacao">Localização</a>
+      <a href="https://wa.me/5519995366783?text=Oi!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" class="botao-nav-whatsapp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1s-.7.8-.9 1c-.2.2-.3.2-.6.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5s-.6-1.5-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- =================== HERO =================== -->
+<section class="hero" id="topo">
+  <div class="container">
+
+    <div class="hero-texto">
+      <span class="eyebrow">direto da fritadeira</span>
+      <h1 class="hero-titulo">
+        Crocante por fora,<br>
+        <span class="hero-titulo-linha2">generoso por <em>dentro<span class="sublinhado"></span></em>.</span>
+      </h1>
+      <p class="descricao">
+        Massa feita diariamente, recheio na medida certa e fritura na hora do pedido.
+        Um pedaço da tradição brasileira, sempre fresquinho — acompanhado do
+        nosso caldo de cana natural, tirado na hora.
+      </p>
+
+      <div class="hero-acoes">
+        <a href="./cardapio/menu.html" class="botao botao-primario">Ver Cardápio</a>
+        <a href="./cardapio/cardapio.html" target="_blank" rel="noopener" class="botao botao-secundario">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1s-.7.8-.9 1c-.2.2-.3.2-.6.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5s-.6-1.5-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+      </div>
+
+      <div class="hero-selos">
+        <div class="hero-selo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20c2-6 3-12 8-12s6 6 8 12" stroke-linecap="round"/><path d="M4 20h16" stroke-linecap="round"/></svg>
+          Frito somente após o pedido
+        </div>
+        <div class="hero-selo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2" stroke-linecap="round"/></svg>
+          Massa fresca todos os dias
+        </div>
+        <div class="hero-selo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3v18M5 3c4 0 4 3 8 3s4-3 8-3v10c-4 0-4 3-8 3s-4-3-8-3" stroke-linejoin="round"/></svg>
+          Tradição desde 2016
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <!-- Ilustração autoral do pastel — protagonista visual do site -->
+      <svg class="pastel-svg" viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pastel artesanal crocante recém-frito, com vapor subindo">
+        <defs>
+          <filter id="crimpar" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="7" result="ruido"/>
+            <feDisplacementMap in="SourceGraphic" in2="ruido" scale="9"/>
+          </filter>
+          <filter id="tostado" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.18" numOctaves="3" seed="4" result="n2"/>
+            <feColorMatrix in="n2" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.24  0 0 0 0 0.06  0 0 0 0.5 0"/>
+          </filter>
+          <linearGradient id="douradoGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#F3C24A"/>
+            <stop offset="55%" stop-color="#D99A1F"/>
+            <stop offset="100%" stop-color="#B9741A"/>
+          </linearGradient>
+          <linearGradient id="recheioGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFF3D6"/>
+            <stop offset="100%" stop-color="#F2D9A1"/>
+          </linearGradient>
+        </defs>
+
+        <ellipse cx="210" cy="300" rx="150" ry="18" fill="#3B2A1D" opacity=".12"/>
+
+        <!-- corpo do pastel com borda crimpada (efeito de turbulência) -->
+        <g filter="url(#crimpar)">
+          <rect x="40" y="70" width="340" height="190" rx="34" fill="url(#douradoGrad)"/>
+          <rect x="40" y="70" width="340" height="190" rx="34" fill="url(#tostado)" opacity=".55"/>
+        </g>
+
+        <!-- ponta aberta mostrando o recheio -->
+        <g filter="url(#crimpar)">
+          <path d="M300 78 C 345 90, 372 120, 375 160 C 378 195, 358 222, 322 232 C 300 210, 292 178, 300 140 C 304 118, 300 96, 300 78 Z" fill="url(#recheioGrad)"/>
+        </g>
+        <g opacity=".85">
+          <circle cx="322" cy="150" r="5" fill="#B5312B" opacity=".55"/>
+          <circle cx="336" cy="172" r="4" fill="#6B5A48" opacity=".4"/>
+          <circle cx="314" cy="180" r="3.5" fill="#B5312B" opacity=".5"/>
+        </g>
+
+        <!-- respingos de fritura -->
+        <circle cx="70" cy="60" r="3" fill="#D99A1F" opacity=".5"/>
+        <circle cx="95" cy="255" r="2.4" fill="#B9741A" opacity=".5"/>
+        <circle cx="365" cy="250" r="2.6" fill="#D99A1F" opacity=".45"/>
+
+        <!-- vapor -->
+        <g class="vapor" fill="none" stroke-width="5" stroke-linecap="round">
+          <path class="v1" d="M120 55 C 110 35, 130 25, 122 5"/>
+          <path class="v2" d="M180 60 C 170 38, 192 28, 182 6"/>
+          <path class="v3" d="M240 58 C 230 36, 252 26, 242 4"/>
+        </g>
+      </svg>
+
+      <div class="selo-carimbo">100% artesanal, feito na hora</div>
+    </div>
+
+  </div>
+
+  <div class="scroll-dica" aria-hidden="true">
+    <span class="barra"></span>
+  </div>
+</section>
+
+<!-- =================== DIFERENCIAIS =================== -->
+<section class="diferenciais" id="diferenciais">
+  <div class="container">
+    <div class="cabecalho-secao centralizado">
+      <span class="eyebrow" style="justify-content:center">nosso jeito de fazer</span>
+      <h2 class="titulo-secao" style="margin:0 auto">O que torna cada pastel especial</h2>
+      <p class="subtitulo-secao">Do preparo da massa à fritura, cada etapa acontece pensando em um único objetivo: entregar o pastel mais fresco e saboroso possível.</p>
+    </div>
+
+    <div class="grade-diferenciais">
+
+      <div class="cartao-diferencial revelar">
+        <div class="icone-diferencial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M4 12h3M17 12h3M12 4v3M12 17v3M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M17.7 6.3l-2.1 2.1M8.4 15.6l-2.1 2.1"/></svg>
+        </div>
+        <h3>Massa preparada diariamente</h3>
+        <p>Sovada e descansada todas as manhãs, para garantir a textura crocante que só a massa fresca proporciona.</p>
+      </div>
+
+      <div class="cartao-diferencial revelar">
+        <div class="icone-diferencial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.4 10.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        </div>
+        <h3>Ingredientes selecionados</h3>
+        <p>Carnes, queijos e temperos escolhidos com cuidado, priorizando fornecedores de confiança.</p>
+      </div>
+
+      <div class="cartao-diferencial revelar">
+        <div class="icone-diferencial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21c2-6 3-12 8-12s6 6 8 12"/><path d="M4 21h16"/><path d="M9 6c-1-2 0-4 1-5M13 6c-1-2 0-4 1-5" opacity=".6"/></svg>
+        </div>
+        <h3>Fritos após o pedido</h3>
+        <p>Nada fica pronto esperando no balcão: o pastel só entra na fritadeira quando o seu pedido chega.</p>
+      </div>
+
+      <div class="cartao-diferencial revelar">
+        <div class="icone-diferencial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 3.5 5 6.6 5 9.5a5 5 0 0 1-10 0C7 9.6 9 6.5 12 3Z"/></svg>
+        </div>
+        <h3>Recheio generoso</h3>
+        <p>Sem economia: cada pastel é recheado com fartura, do jeitinho que a gente gosta de comer.</p>
+      </div>
+
+      <div class="cartao-diferencial revelar">
+        <div class="icone-diferencial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3c1 2 1 3 0 5M12 3c1 2 1 3 0 5M16 3c1 2 1 3 0 5"/><path d="M6 8h12l-1 5a5 5 0 0 1-10 0L6 8Z"/><path d="M10 19h4v2h-4z"/></svg>
+        </div>
+        <h3>Caldo de cana natural</h3>
+        <p>Cana moída na hora, sem conservantes — o acompanhamento perfeito para refrescar entre uma mordida e outra.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =================== AVALIAÇÕES =================== -->
+<section class="secao-avaliacoes" id="avaliacoes">
+  <div class="container">
+    <div class="cabecalho-secao centralizado">
+      <span class="eyebrow" style="justify-content:center">quem prova, aprova</span>
+      <h2 class="titulo-secao" style="margin:0 auto">O que dizem os nossos clientes</h2>
+    </div>
+
+    <div class="grade-avaliacoes">
+
+      <div class="cartao-avaliacao revelar">
+        <div class="estrelas">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+        </div>
+        <p class="depoimento">"O pastel chega quentinho e estala de tão crocante. Dá pra sentir que é feito na hora, sem pressa."</p>
+        <div class="autor-avaliacao">
+          <div class="avatar-inicial">M</div>
+          <div>
+            <div class="nome">Mariana Alves</div>
+            <div class="detalhe">Cliente desde 2022</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cartao-avaliacao revelar">
+        <div class="estrelas">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+        </div>
+        <p class="depoimento">"O caldo de cana é surpreendente, bem geladinho e natural. Virou parada obrigatória depois do trabalho."</p>
+        <div class="autor-avaliacao">
+          <div class="avatar-inicial">R</div>
+          <div>
+            <div class="nome">Rafael Souza</div>
+            <div class="detalhe">Cliente frequente</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cartao-avaliacao revelar">
+        <div class="estrelas">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9L19 7.6l-4.7 4.2L15.8 19 10 15.6 4.2 19l1.5-7.2L1 7.6l6.4-.7z"/></svg>
+        </div>
+        <p class="depoimento">"Atendimento simpático, ambiente limpo e organizado. Dá pra ver o cuidado em cada detalhe."</p>
+        <div class="autor-avaliacao">
+          <div class="avatar-inicial">C</div>
+          <div>
+            <div class="nome">Carla Nogueira</div>
+            <div class="detalhe">Cliente desde 2023</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =================== SOBRE =================== -->
+<section class="secao-sobre" id="sobre">
+  <div class="container grade-sobre">
+
+    <div class="visual-sobre revelar">
+      <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="10" y="40" width="280" height="180" rx="16" fill="#F0E4CB"/>
+        <rect x="10" y="40" width="280" height="46" rx="16" fill="#B5312B"/>
+        <rect x="10" y="70" width="280" height="16" fill="#B5312B"/>
+        <text x="150" y="70" text-anchor="middle" font-family="Fraunces, serif" font-size="20" fill="#FFF3D6" font-weight="600">Pastel &amp; Cia</text>
+        <circle cx="70" cy="150" r="30" fill="#F0B429"/>
+        <circle cx="150" cy="160" r="24" fill="#D99A1F"/>
+        <circle cx="222" cy="148" r="28" fill="#F0B429"/>
+        <path d="M40 210c8-14 20-14 30 0M120 214c8-14 20-14 30 0M192 210c8-14 20-14 30 0" stroke="#B5312B" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div>
+      <span class="eyebrow">nossa história</span>
+      <h2 class="titulo-secao">Tradição de família, no ponto certo</h2>
+      <p class="subtitulo-secao">Tudo começou com uma receita de família e a vontade de servir pastéis do jeito que a gente gosta: crocantes, quentinhos e feitos com atenção a cada detalhe. Hoje, a Pastel &amp; Cia mantém viva essa tradição, unindo o sabor de sempre a um ambiente acolhedor e um atendimento que trata cada cliente como parte da família.</p>
+
+      <div class="linha-tempo">
+        <div class="item-tempo">
+          <span class="ano">Origem</span>
+          <p>Uma receita passada de geração em geração, aperfeiçoada até chegar ao ponto ideal de massa e recheio.</p>
+        </div>
+        <div class="item-tempo">
+          <span class="ano">Hoje</span>
+          <p>Ingredientes selecionados, fritura na hora e um cardápio que homenageia os sabores clássicos brasileiros.</p>
+        </div>
+        <div class="item-tempo">
+          <span class="ano">Sempre</span>
+          <p>Um ambiente limpo, organizado e acolhedor, para você sentir o cheirinho de comida caseira assim que entrar.</p>
+        </div>
+      </div>
+
+      <p class="assinatura-sobre">— com carinho, a família Pastel &amp; Cia</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- =================== LOCALIZAÇÃO =================== -->
+<section class="secao-localizacao" id="localizacao">
+  <div class="container">
+    <div class="cabecalho-secao centralizado">
+      <span class="eyebrow" style="justify-content:center">venha nos visitar</span>
+      <h2 class="titulo-secao" style="margin:0 auto">Onde estamos</h2>
+    </div>
+
+    <div class="grade-local">
+      <div class="cartao-info-local revelar">
+
+        <div class="linha-info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-7.3 7-12a7 7 0 1 0-14 0c0 4.7 7 12 7 12Z"/><circle cx="12" cy="9" r="2.6"/></svg>
+          <div>
+            <h4>Endereço</h4>
+            <p> R. Eduardo Medon, 751<br> Santa Sofia, Americana - SP</p>
+          </div>
+        </div>
+
+        <div class="linha-info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          <div>
+            <h4>Horário de funcionamento</h4>
+            <p>Terça a domingo: 11h às 21h<br>Segunda-feira: fechado</p>
+          </div>
+        </div>
+
+        <div class="linha-info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg>
+          <div>
+            <h4>Contato</h4>
+            <p>(19) 99536-6783 — pedidos pelo WhatsApp</p>
+          </div>
+        </div>
+
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Rua+Eduardo+Medon+751+Santa+Sofia+Americana+SP" target="_blank" rel="noopener" class="botao botao-primario" style="align-self:flex-start; margin-top:6px;">
+          Como Chegar
+        </a>
+      </div>
+
+      <div class="mapa-wrap revelar">
+        <iframe
+          src="https://www.google.com/maps?q=R.%20Eduardo%20Medon%2C%20751%20-%20Santa%20Sofia%2C%20Americana%20-%20SP&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa de localização da Pastel & Cia">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== RODAPÉ =================== -->
+<footer class="rodape">
+  <div class="container">
+    <div class="grade-rodape">
+
+      <div>
+        <a href="#topo" class="logo logoimg">
+          <img src="./img/logo.png" alt="logo" >
+          Pastel <span class="logo-e">&amp;</span> Cia
+        </a>
+        <p class="assinatura">Pastéis artesanais fritos na hora e caldo de cana natural, com o sabor de sempre.</p>
+        <div class="redes-sociais">
+          <a href="https://wa.me/5519995366783" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h5>Navegação</h5>
+        <ul class="lista-rodape">
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#sobre">Nossa história</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Horários</h5>
+        <ul class="lista-rodape">
+          <li>Terça a domingo</li>
+          <li>11h às 21h</li>
+          <li>Segunda: fechado</li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Endereço</h5>
+        <ul class="lista-rodape">
+          <li>R. Eduardo Medon, 751</li>
+          <li> Santa Sofia, Americana - SP</li>
+          <li>(11) 99999-9999</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="rodape-fim">
+      <span>© <span id="anoAtual"></span> Pastel &amp; Cia. Todos os direitos reservados.</span>
+      <span>Feito com carinho e muita massa fresca.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- =================== WHATSAPP FLUTUANTE =================== -->
+<a href="https://wa.me/5519995366783?text=Oi!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" class="whatsapp-flutuante" aria-label="Pedir pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1s-.7.8-.9 1c-.2.2-.3.2-.6.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5s-.6-1.5-.8-2c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+</a>
+
+<script src="js/cardapio-loader.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

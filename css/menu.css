@@ -1,0 +1,295 @@
+/* =====================================================================
+   PASTEL & CIA — cardapio.css
+   Cardápio de leitura: sem carrinho, sem checkout, sem cara de app.
+   Reaproveita as variáveis definidas em css/style.css (:root).
+   ===================================================================== */
+
+body.corpo-cardapio{
+  background: var(--papel);
+}
+
+/* ---------- HEADER ---------- */
+.header-cardapio{
+  position: sticky;
+  top:0; left:0; right:0;
+  z-index: 100;
+  background: rgba(255,252,246,.94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(201,166,107,.35);
+}
+.header-cardapio-conteudo{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 18px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.botao-voltar{
+  display:flex; align-items:center; gap:6px;
+  color: var(--marrom-suave);
+  font-weight:500;
+  font-size:.92rem;
+  padding: 8px 10px 8px 4px;
+  border-radius: 999px;
+  transition: color var(--transicao), background var(--transicao);
+  flex-shrink:0;
+}
+.botao-voltar svg{ width:18px; height:18px; }
+.botao-voltar:hover{ color: var(--marrom); background: var(--kraft); }
+
+.titulo-header-cardapio{
+  display:flex; align-items:center; gap:10px;
+  font-family: var(--fonte-display);
+  font-size: 1.2rem;
+  font-weight:600;
+  color: var(--marrom);
+  white-space:nowrap;
+}
+.titulo-header-cardapio svg{ width:28px; height:28px; flex-shrink:0; }
+
+.botao-whatsapp-header{
+  padding: 11px 20px;
+  font-size:.88rem;
+  display:flex; align-items:center; gap:8px;
+  flex-shrink:0;
+}
+.botao-whatsapp-header span{ display:inline; }
+
+/* menu de categorias (navegação por âncora) */
+.nav-categorias-cardapio{
+  display:flex;
+  gap: 8px;
+  overflow-x:auto;
+  padding: 0 24px 14px;
+  max-width: 1180px;
+  margin: 0 auto;
+  scrollbar-width: none;
+}
+.nav-categorias-cardapio::-webkit-scrollbar{ display:none; }
+.link-categoria-cardapio{
+  flex-shrink:0;
+  display:inline-flex; align-items:center; gap:7px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: var(--kraft);
+  color: var(--marrom-suave);
+  font-size:.88rem;
+  font-weight:600;
+  transition: background var(--transicao), color var(--transicao), transform var(--transicao);
+}
+.link-categoria-cardapio:hover{ transform: translateY(-2px); }
+.link-categoria-cardapio.ativo{
+  background: var(--vermelho);
+  color:#fff;
+}
+
+/* ---------- HERO ---------- */
+.hero-cardapio{
+  padding: 54px 0 20px;
+  background: radial-gradient(circle at 85% 15%, rgba(240,180,41,.14), transparent 55%);
+}
+.hero-cardapio-conteudo{
+  display:grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items:center;
+  gap: 40px;
+}
+.hero-cardapio-texto h1{
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height:1.2;
+  margin: 4px 0 14px;
+}
+.hero-cardapio-texto .subtitulo-secao{ margin-top:0; margin-bottom: 24px; }
+
+.busca-cardapio{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background: var(--kraft);
+  border-radius: 999px;
+  padding: 13px 22px;
+  max-width: 420px;
+  transition: box-shadow var(--transicao);
+}
+.busca-cardapio:focus-within{ box-shadow: 0 0 0 2px var(--dourado-vivo); }
+.busca-cardapio svg{ width:19px; height:19px; color: var(--marrom-suave); flex-shrink:0; }
+.busca-cardapio input{
+  border:0; background:transparent; outline:none;
+  width:100%; font-family: var(--fonte-corpo); font-size:.98rem; color: var(--marrom);
+}
+.busca-cardapio input::placeholder{ color: var(--marrom-suave); opacity:.75; }
+
+.hero-cardapio-visual{
+  position:relative;
+  display:flex; align-items:center; justify-content:center;
+  min-height: 220px;
+}
+.hero-cardapio-visual .hero-glow{
+  position:absolute;
+  width: 300px; height:300px;
+  background: radial-gradient(circle, rgba(240,180,41,.32), rgba(240,180,41,0) 70%);
+}
+.pastel-svg-pequeno{
+  position:relative;
+  width: min(85%, 280px);
+  filter: drop-shadow(0 20px 26px rgba(59,42,29,.28));
+  animation: flutuarPequeno 6s ease-in-out infinite;
+}
+@keyframes flutuarPequeno{
+  0%,100%{ transform: translateY(0) rotate(-2deg); }
+  50%{ transform: translateY(-10px) rotate(-1deg); }
+}
+.hero-cardapio-visual .vapor path{ opacity:0; transform-origin:bottom center; }
+.hero-cardapio-visual .v1{ animation: subirVaporPeq 3.2s ease-in-out infinite; }
+.hero-cardapio-visual .v2{ animation: subirVaporPeq 3.2s ease-in-out infinite .6s; }
+.hero-cardapio-visual .v3{ animation: subirVaporPeq 3.2s ease-in-out infinite 1.2s; }
+@keyframes subirVaporPeq{
+  0%{ opacity:0; transform: translateY(6px) scaleY(.85); }
+  30%{ opacity:.55; }
+  75%{ opacity:.18; }
+  100%{ opacity:0; transform: translateY(-34px) scaleY(1.1); }
+}
+
+/* ---------- CONTEÚDO / SEÇÕES DE CATEGORIA ---------- */
+.pagina-cardapio{ padding: 50px 0 20px; }
+
+.secao-categoria-cardapio{
+  margin-bottom: 76px;
+  scroll-margin-top: 128px; /* compensa o header fixo ao usar âncoras */
+  opacity:0;
+  transform: translateY(20px);
+}
+.secao-categoria-cardapio.mostrar{
+  opacity:1; transform:none;
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.cabecalho-categoria-cardapio{
+  display:flex;
+  align-items:baseline;
+  gap: 14px;
+  margin-bottom: 6px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--dourado-vivo);
+}
+.cabecalho-categoria-cardapio .icone-categoria{ font-size: 1.6rem; line-height:1; }
+.cabecalho-categoria-cardapio h2{
+  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+}
+.descricao-categoria-cardapio{
+  color: var(--marrom-suave);
+  font-size: .95rem;
+  margin: 14px 0 34px;
+  max-width: 560px;
+}
+
+/* ---------- LISTA DE ITENS (estilo cardápio impresso) ---------- */
+.lista-itens-cardapio{
+  display:flex;
+  flex-direction:column;
+}
+.item-cardapio{
+  padding: 22px 0;
+  border-bottom: 1px dashed rgba(201,166,107,.55);
+}
+.item-cardapio:last-child{ border-bottom:0; }
+
+.linha-nome-preco{
+  display:flex;
+  align-items:baseline;
+  gap: 10px;
+}
+.nome-item-cardapio{
+  font-family: var(--fonte-display);
+  font-weight:600;
+  font-size: 1.08rem;
+  color: var(--marrom);
+  white-space: nowrap;
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+}
+.linha-pontilhada{
+  flex:1;
+  border-bottom: 2px dotted var(--kraft-escuro);
+  transform: translateY(-5px);
+  min-width: 24px;
+}
+.preco-item-cardapio{
+  font-weight:700;
+  font-size: 1.08rem;
+  color: var(--vermelho);
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.descricao-item-cardapio{
+  color: var(--marrom-suave);
+  font-size: .92rem;
+  margin-top: 6px;
+  max-width: 620px;
+}
+
+/* selos de destaque */
+.selo-item{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  font-family: var(--fonte-corpo);
+  font-size:.68rem;
+  font-weight:700;
+  letter-spacing:.3px;
+  text-transform:uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  transform: translateY(-1px);
+  white-space:nowrap;
+}
+.selo-mais-vendido{ background: rgba(240,180,41,.22); color:#8a6410; }
+.selo-novidade{ background: rgba(181,49,43,.12); color: var(--vermelho); }
+.selo-picante{ background: rgba(59,42,29,.08); color: var(--marrom); }
+.selo-favorito-da-casa{ background: rgba(181,49,43,.12); color: var(--vermelho); }
+
+/* ---------- ESTADO VAZIO ---------- */
+.estado-vazio{
+  text-align:center;
+  padding: 70px 20px;
+  color: var(--marrom-suave);
+}
+.estado-vazio svg{ width:46px; height:46px; margin-bottom:14px; color: var(--kraft-escuro); }
+
+/* ---------- CHAMADA FINAL ---------- */
+.chamada-final-cardapio{
+  background: var(--kraft);
+  padding: 80px 0 90px;
+  text-align:center;
+}
+.chamada-final-cardapio .titulo-secao{ margin: 8px auto 12px; }
+.botao-whatsapp-final{ margin-top: 26px; display:inline-flex; }
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width: 900px){
+  .hero-cardapio-conteudo{ grid-template-columns: 1fr; }
+  .hero-cardapio-visual{ order:-1; min-height: 180px; }
+  .pastel-svg-pequeno{ width: 200px; }
+}
+
+@media (max-width: 760px){
+  .titulo-header-cardapio span:last-child{ font-size:1.05rem; }
+  .botao-whatsapp-header span{ display:none; }
+  .botao-whatsapp-header{ padding: 11px 14px; }
+  .hero-cardapio{ padding-top: 34px; }
+  .secao-categoria-cardapio{ margin-bottom: 56px; scroll-margin-top: 150px; }
+  .nome-item-cardapio{ font-size: 1rem; }
+  .linha-nome-preco{ flex-wrap: wrap; }
+}
+
+@media (max-width: 480px){
+  .botao-voltar span{ display:none; }
+  .header-cardapio-conteudo{ gap:10px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .secao-categoria-cardapio{ opacity:1; transform:none; }
+}
